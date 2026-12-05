@@ -1,0 +1,6 @@
+OFFLINE FLIGHT SIMULATOR 2026 - INSTALLER NOTICE
+
+This is a fictional game project. By installing it, you agree that it is provided
+for personal entertainment and without warranty. The game may use third-party
+web resources when connected to the internet. This installer does not grant
+ownership of third-party software or assets.
