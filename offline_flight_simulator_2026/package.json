@@ -1,0 +1,27 @@
+{
+  "name": "offline-flight-simulator-2026",
+  "version": "1.0.0",
+  "description": "Offline Flight Simulator 2026 desktop game",
+  "main": "main.js",
+  "author": "Offline Flight Simulator 2026",
+  "license": "UNLICENSED",
+  "scripts": { "dist": "electron-builder --win nsis portable" },
+  "devDependencies": { "electron": "^35.0.0", "electron-builder": "^26.0.12" },
+  "build": {
+    "appId": "com.offlineflightsimulator2026.app",
+    "productName": "Offline Flight Simulator 2026",
+    "files": ["index.html", "main.js", "package.json"],
+    "directories": { "output": "dist" },
+    "win": { "target": ["nsis", "portable"], "artifactName": "Offline-Flight-Simulator-2026-${target}.${ext}" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Offline Flight Simulator 2026",
+      "uninstallDisplayName": "Offline Flight Simulator 2026",
+      "license": "LICENSE.txt"
+    },
+    "portable": { "artifactName": "Offline-Flight-Simulator-2026-Portable.${ext}" }
+  }
+}
