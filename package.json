@@ -12,7 +12,6 @@
     "productName": "Offline Flight Simulator 2026",
     "files": ["index.html", "main.js", "package.json"],
     "directories": { "output": "dist" },
-    "win": { "target": ["nsis", "portable"], "artifactName": "Offline-Flight-Simulator-2026-${target}.${ext}" },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
